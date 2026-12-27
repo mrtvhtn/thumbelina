@@ -18,3 +18,38 @@ var CHAPTERS=[
    r:'Вдруг налетел большой майский жук, обхватил Дюймовочку за тонкую талию и унёс на дерево. Сначала она показалась ему прелестной, хоть и совсем не походила на жука. Но когда в гости слетелись жучихи и, презрительно шевеля усиками, зажужжали: «У неё всего две ножки и совсем нет усиков — какая она некрасивая!», жук тоже поверил чужим словам. Он спустился с дерева и оставил её на ромашке.',
    m:'Второй мир — тщеславие и рабство перед мнением толпы. Тот, кто не имеет собственного сердца и судит о красоте по шепоту окружения, предаст в ту же секунду, когда ты окажешься «не такой, как все».'}
 ];
+CHAPTERS.push(
+  {n:'Глава V • Лето в лесу и холодная осень',t:'The Forest & The Field Mouse',
+   o:'All summer long poor Thumbelina lived quite alone in the great forest. She wove herself a bed of grass, drank dew from the flowers, and listened to the birds. But then summer ended, the birds flew away, and piercing autumn winds began to blow. Shivering with cold, she reached a stubble field and knocked at the door of a practical Field Mouse, who took her in to tidy her rooms and tell stories.',
+   r:'Всё лето бедная Дюймовочка прожила совсем одна в большом лесу: сплела себе постельку из травы, пила росу с цветов и слушала пение птиц. Но лето прошло, птицы улетели, и подули пронизывающие осенние ветры. Дрожа от холода, она вышла к сжатому полю и постучалась в норку рассудительной Полевой Мыши, которая приютила её с условием убирать комнаты и рассказывать сказки.',
+   m:'Наступает пора одиночества и осеннего холода, когда прежние песни стихают. Но даже в суровом испытании душа не ожесточается, а согревает дом трудом, добротой и живым словом.'},
+  {n:'Глава VI • Богатый сосед Крот',t:'The Wealthy Mole',
+   o:'Soon their neighbor, a wealthy Mole in a black velvet coat, came to visit. He was rich and learned, with vast underground halls, yet he hated the sun and the lovely flowers because he had never seen them. Enchanted by Thumbelina’s sweet voice, the Mole fell in love with her and dug a long subterranean tunnel connecting his grand palace to the Field Mouse’s home.',
+   r:'Вскоре в гости зашёл сосед — богатый Крот в чёрной бархатной шубе. Он был знатен и учён, владел огромными подземными чертогами, но ненавидел солнце и прекрасные цветы, которых никогда не видел. Очарованный нежным голосом Дюймовочки, Крот влюбился в неё и прорыл длинный подземный ход из своего дворца к жилищу Полевой Мыши.',
+   m:'Третий мир — позолоченная подземная клетка. Крот предлагает достаток и покой, но его богатство существует только в темноте. Принять такой союз — значит навсегда отречься от солнца, неба и свободы.'},
+  {n:'Глава VII • Спасённая ласточка',t:'The Frozen Swallow',
+   o:'In the dark tunnel lay a swallow that had fallen frozen from the sky. While the Mole kicked it aside, Thumbelina came secretly at night, wove a warm blanket of hay, and laid her head against the bird’s breast. Suddenly she heard a faint beating inside — the swallow was alive! All winter long she nursed the bird in secret until spring warmed the earth and the swallow flew out into the sunlight.',
+   r:'В тёмном коридоре лежала ласточка, упавшая с неба и окоченевшая от стужи. Крот пренебрежительно оттолкнул её, но Дюймовочка тайком пришла ночью, сплела тёплое покрывало из сена и приложила голову к груди птицы. Вдруг внутри послышался тихий стук — ласточка была жива! Всю зиму девочка тайно выхаживала птицу, пока весна не согрела землю и ласточка не вылетела на солнечный свет.',
+   m:'Там, где расчётливый разум видит лишь бесполезную тяжесть, любящее сердце слышит биение жизни. Бескорыстное милосердие в темноте становится тем самым чудом, которое позже спасёт саму спасительницу.'},
+  {n:'Глава VIII • Прощание с солнцем и имя Майя',t:'Wings of Light & The Name Maya',
+   o:'Autumn returned, and the Field Mouse insisted Thumbelina must marry the Mole and never see the warm sun again. On her wedding day she stepped outside to say farewell to the sky — and down flew her grateful swallow, carrying her far away to the sunlit southern lands. In the heart of the brightest white flower stood the King of the Flowers, who placed a golden crown upon her head, gave her transparent wings, and named her Maya.',
+   r:'Вернулась осень, и Полевая Мышь объявила, что Дюймовочка должна выйти за Крота и навсегда проститься с тёплым солнцем. В день свадьбы она вышла за порог попрощаться с небом — и с высоты спустилась спасённая ею ласточка, унеся её далеко на юг, в край вечного света. В чашечке самого ослепительного белого цветка стоял Король Эльфов: он возложил на её голову золотую корону, подарил прозрачные крылья и дал ей новое имя — Майя.',
+   m:'Четвёртый мир — встреча равных душ в свете. Когда человек отказывается продать солнце за подземный покой, к нему прилетает его благодарность — и дарит крылья, свободу и подлинное имя.'}
+);
+var WORLDS=[
+  {t:'1. Мир Сына Жабы • Инфантильное присвоение',o:'"Koax, koax, brekke-ke-kex!" was all he could say — blind instinct without speech, choice, or respect for her soul.',r:'Первый мир — стихия болота и инерции. Здесь красоту хотят просто забрать себе как вещь, не спрашивая согласия, без диалога, без интереса к мыслям и чувствам девушки. Главное правило для Евы: там, где нет уважения к твоей свободе и голосу, нет любви.'},
+  {t:'2. Мир Майского Жука • Рабство перед чужим мнением',o:'Because the others said she was ugly, the cockchafer began to think so too — vanity ruled by the crowd.',r:'Второй мир — тщеславие и зависимость от толпы. Сначала он восхищается тобой, но стоит окружению шепнуть, что ты «не такая, как все», он отказывается от тебя. Настоящее чувство никогда не стыдится твоей индивидуальности.'},
+  {t:'3. Мир Крота • Позолоченная подземная клетка',o:'He was rich and learned, yet he hated the sun and the lovely flowers — security purchased by exile from the sky.',r:'Третий мир — расчётливый материализм. Крот богат и практичен, но он живёт под землёй и ненавидит солнце и музыку. Даже если «здравый смысл» Полевой Мыши советует согласиться ради достатка, душа не должна менять небо на сытую темноту.'},
+  {t:'4. Мир Ангела Цветов • Духовное равенство и крылья',o:'He placed a golden crown upon her head, gave her transparent wings, and named her Maya — mutual freedom and kinship.',r:'Четвёртый мир — подлинная встреча равных душ. Здесь тебя не запирают в клетку и не переделывают: тебе дарят крылья, уважают твою творческую свободу и называют твоим настоящим именем.'}
+];
+var YM='https://music.yandex.'+'ru/album/';
+var MUSIC_PIECES=[
+  {t:'Дюймовочка. Часть 1 • Marta Vakhtina (2026)',d:'Музыкальное воплощение рождения хрупкой души в лепестках тюльпана и её первого взгляда на свет. Лейбл: Marta Vakhtina.',url:YM+'45639891'},
+  {t:'Дюймовочка. Часть 2 • Marta Vakhtina (2026)',d:'Музыкальная картина странствия по реке на листе кувшинки и испытаний среди чужого мира. Лейбл: Marta Vakhtina.',url:YM+'45508286'}
+];
+var WORDS=[
+  {o:'Thumbelina / Maya',tr:'[Самбели́на / Ма́йя]',n:'От уменьшительного прозвища «девочка с дюйм» к подлинному имени Майя, которое даётся свободной душе.'},
+  {o:'A faint beating inside',tr:'[Э фейнт би́тин инса́йд]',n:'«Тихий стук внутри» — живое сострадание к замёрзшей ласточке, которое открывает путь к спасению.'},
+  {o:'Wings of light',tr:'[Уи́нгз оф лайт]',n:'«Крылья света» — награда за отказ остаться в темноте крота ради мнимого покоя.'}
+];
+var CHAT=[{role:'bot',o:'Welcome to my study, dear Eva! I am Hans Christian Andersen.',r:'Добро пожаловать в мою мастерскую, дорогая Ева! Я Ганс Христиан Андерсен. Эта живая книга создана специально для тебя — чтобы ты всегда умела различать настоящую любовь и духовное равенство от золотых клеток и чужих иллюзий. Спроси меня о любом герое сказки!'}];
