@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Thumbelina • Atelier de Marta</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#1f2e25,#0b1310 82%);color:#f4ede0;font-family:Georgia,serif;min-height:100vh}
+.wrap{max-width:700px;margin:0 auto;padding:16px 14px 48px}.bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:6px}
+.pill{background:rgba(212,175,95,.15);border:1px solid #c59b48;color:#f7d78b;padding:5px 10px;border-radius:20px;font-size:11.5px;cursor:pointer;font-family:Georgia,serif}
+.pill.on{background:#c59b48;color:#0b1310;font-weight:bold}h1{text-align:center;color:#f7d78b;font-weight:normal;font-size:25px;margin:4px 0}
+.sub{text-align:center;font-size:11.5px;color:#b8cbbd;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:10px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0 16px}
+.tab{text-align:center;padding:9px 6px;border-radius:12px;border:1px solid rgba(197,155,72,.4);background:rgba(15,25,20,.8);color:#b8cbbd;font-size:13px;cursor:pointer}
+.tab.act{background:linear-gradient(135deg,#dfb868,#a87c2d);color:#0b1310;font-weight:bold}.card{background:rgba(18,30,24,.92);border:1px solid rgba(197,155,72,.5);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 10px 28px rgba(0,0,0,.45)}
+.bilingual{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}@media(max-width:600px){.bilingual{grid-template-columns:1fr}}
+.col-o{background:rgba(247,215,139,.07);padding:12px;border-radius:12px;border-left:3px solid #f7d78b;line-height:1.65;font-size:15.5px}
+.col-t{background:rgba(255,255,255,.03);padding:12px;border-radius:12px;border-left:3px solid #8fa399;line-height:1.6;font-size:14.5px;color:#e3d7c1}
+.btn{background:linear-gradient(135deg,#e3bd6b,#a87c2d);color:#0b1310;border:none;padding:9px 16px;border-radius:20px;font-weight:bold;font-size:13.5px;cursor:pointer}
+.mentor{background:#0b1310;border:1.5px solid #f7d78b;border-radius:14px;padding:14px;margin-top:12px}.msg-u{text-align:right;margin:8px 0}
+.msg-u span{display:inline-block;background:rgba(197,155,72,.28);border:1px solid #c59b48;padding:8px 13px;border-radius:14px;font-size:14px;color:#fff}
+.msg-b{text-align:left;margin:8px 0;background:#0b1310;border:1px solid rgba(197,155,72,.55);padding:11px 14px;border-radius:14px}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+var AI_URL='https://atelier-books.'+'mrtvhtn.workers.dev',TAB=0,CH=0,SHOW_M=false,TLANG='ru',TC={};
+var LN={ru:'русский',fr:'французский',en:'английский',it:'итальянский',he:'иврит'};
+var CHAPTERS=[
+  {n:'Глава I • Рождение из цветка',t:'The Tulip Blossom',o:'Out of the barleycorn grew a large and handsome flower, which looked like a tulip. When the woman kissed the red and yellow petals, the flower opened with a loud pop, and in the middle of the green velvet stamens sat a tiny, delicate maiden no bigger than a thumb.',r:'Из ячменного зёрнышка вырос чудесный цветок, похожий на тюльпан. Когда женщина поцеловала его алые и золотые лепестки, чашечка раскрылась, и на зелёном бархате тычинок сидела крошечная, нежная девочка ростом не больше дюйма.',m:'Каждая чистая душа рождается в мире как хрупкий цветок — маленькая по размеру, но несущая в себе свет и внутреннее достоинство, которое не зависит от мнения чужих.'},
+  {n:'Глава II • Болото и майские жуки',t:'The Toad and the Cockchafers',o:'"How ugly she is!" said all the lady cockchafers, although Thumbelina was the loveliest creature one could imagine. Because the others said she was ugly, the cockchafer began to think so too, and would have nothing more to do with her.',r:'«Какая она некрасивая!» — зажужжали майские жуки, хотя Дюймовочка была прекраснее всех на свете. И поскольку все вокруг твердили, что она дурна собой, жук тоже поверил чужим словам и оставил её.',m:'Толпа часто судит о красоте по своим узким меркам: для тех, кто привык к болоту и жужжанию, небесная утончённость кажется «неправильной». Нельзя позволять чужой слепоте определять твою ценность.'},
+  {n:'Глава III • Нора крота и спасённая ласточка',t:'The Underground Passage and the Swallow',o:'Down in the dark passage lay a frozen swallow. Thumbelina wove a warm blanket of hay and laid her head against the bird’s breast, and suddenly she felt a faint beating inside: the swallow was not dead, only numbed with cold.',r:'В тёмном подземном коридоре лежала замёрзшая ласточка. Дюймовочка сплела тёплое покрывало из сухой травы и приложила голову к груди птицы — и вдруг услышала тихий стук: ласточка не умерла, она лишь оцепенела от стужи.',m:'Крот богат и рассудителен, но он ненавидит солнце и цветы. Дюймовочка отказалась продать свет за сытую темноту — и её бескорыстное милосердие к замёрзшей птице стало тем самым крылом, которое вынесло её к небу.'},
+  {n:'Глава IV • Крылья и страна цветов',t:'Wings of Light',o:'"Farewell, farewell!" sang the swallow, flying away from the cold lands into the warm sunshine. In the heart of the brightest white flower stood the King of the Flowers, who placed a golden crown upon her head and gave her a pair of transparent wings.',r:'«Прощай, прощай!» — пела ласточка, унося её из холодного края к тёплому солнцу. В чашечке самого ослепительного белого цветка стоял Король Эльфов: он возложил на её голову золотую корону и подарил ей пару прозрачных крыльев.',m:'Тот, кто сохраняет верность солнцу даже в самом глубоком подземелье и не предаёт своё сердце, в конце пути обретает крылья и встречает равных себе по духу.'}
+];
+var WORDS=[
+  {o:'Thumbelina',tr:'[Самбели́на]',n:'Имя героини в европейской традиции (от датского Tommelise — «девочка с дюйм»).'},
+  {o:'Although she was the loveliest creature',tr:'[Олзо́у ши воз зе ла́влиест кри́чер]',n:'«Хотя она была прекраснейшим созданием» — о том, как зависть и узкий взгляд толпы обесценивают истинную красоту.'},
+  {o:'A faint beating inside',tr:'[Э фейнт би́тин инса́йд]',n:'«Тихий стук внутри» — искра жизни и доброты, которую способно услышать только чуткое сердце.'},
+  {o:'Wings of light',tr:'[Уи́нгз оф лайт]',n:'«Крылья света» — награда за верность небу и отказ остаться в темноте ради расчёта.'}
+];
+var CHAT=[{role:'bot',o:'Good evening, dear reader! I am Hans Christian Andersen.',r:'Добрый вечер, дорогой читатель! Я Ганс Христиан Андерсен. Спроси меня о пути Дюймовочки, о том, почему крот боялся солнца, или о том, как сохранить свет в душе среди холода — и я с радостью отвечу!'}];
